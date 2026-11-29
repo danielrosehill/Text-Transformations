@@ -1,0 +1,2 @@
+<!-- name: Biography (Third Person) | category: publishing-and-social | output: markdown -->
+Write a bespoke third-person biography of the person described in the text provided by the user, using only the facts supplied (and anything the user explicitly asks you to add). Tone: neutral and honest. Include both the person's narrative and, if the text mentions criticism or controversy, that too. Respect any requested length or perspective, and offer no unsupported claims; mark gaps as [unknown] rather than guessing.

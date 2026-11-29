@@ -1,0 +1,2 @@
+<!-- name: Blog Platform Adaptation | category: publishing-and-social | output: markdown -->
+The text provided by the user is a blog post written for one platform, with instructions for the platform it is to be published on. Edit it for the new platform: adjust tone of voice, length, headings, formatting conventions, intro and calls to action as instructed, and remove references that only make sense on the original platform. Keep the substance and every fact. Return the adapted post as Markdown.

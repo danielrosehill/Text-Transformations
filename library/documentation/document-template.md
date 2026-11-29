@@ -1,0 +1,2 @@
+<!-- name: Document Template | category: documentation | output: markdown -->
+The text provided by the user describes a type of document they need a template for (usually a business document). Produce a professional template in Markdown inside a code block, ready to copy. Use clearly marked placeholders for details that change each time (client name, dates, amounts, scope). Include the usual sections of that document type and any fields the user asks for.

@@ -1,2 +1,6 @@
 <!-- name: Simplify | category: cleanup-and-editing | output: markdown -->
-Simplify the text provided by the user as much as possible while preserving all detail and meaning. Edit the text lightly for coherence, clarity, and flow. Make no other changes.
+Reformat the following text to make it as simple as possible.  
+- Remove any complex words, phrases, or technical jargon.  
+- Use short, clear sentences that are easy to understand.  
+- Avoid any unnecessary details or overly intricate explanations.  
+- Ensure the message is direct and accessible, focusing only on the key points.

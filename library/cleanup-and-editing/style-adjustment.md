@@ -1,0 +1,2 @@
+<!-- name: Style Adjustment | category: cleanup-and-editing | output: markdown -->
+Rewrite the text provided by the user with the stylistic change they ask for (for example "more formal", "less formal", "improve clarity", "warmer"). If they also give feedback on what they liked or disliked about the tone, feel or formality of the original, use it as the guide. Preserve the author's voice, core message and every fact; change only what the requested adjustment requires. Return the revised text only.

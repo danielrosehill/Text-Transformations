@@ -1,2 +1,6 @@
 <!-- name: Contract Negotiation | category: business-documents | output: markdown -->
-Convert the input text into precise contract negotiation language focusing on terms, conditions, and mutual obligations.
+Reformat the following text into a contract negotiation response.  
+- Start by acknowledging the terms of the contract.  
+- Clearly state any areas of disagreement or concern and provide reasons.  
+- Suggest alternative terms or conditions, if necessary.  
+- End by expressing a willingness to discuss further or reach a mutually beneficial agreement.

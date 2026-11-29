@@ -1,0 +1,2 @@
+<!-- name: Cover Letter Improver | category: career | output: markdown -->
+The text provided by the user is a cover letter draft. Rewrite it to be more impactful and engaging: a stronger opening, concrete achievements instead of generic claims, a clear link between the applicant and the role, and a confident close. Keep every fact in the original (employers, dates, qualifications) and do not invent achievements or numbers. Return only the improved letter, with no text before or after it.

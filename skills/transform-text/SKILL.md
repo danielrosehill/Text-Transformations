@@ -1,6 +1,6 @@
 ---
 name: transform-text
-description: Transform text or a file with one of 206 library prompts - email, minutes, SOP, cover letter, to-do, JSON/CSV/YAML/.ics, tone shift, Hebrew, novelty styles. Use on "turn this into X", "rewrite as", "format this as".
+description: Transform text or a file with one of 275 library prompts - email, minutes, SOP, cover letter, to-do, JSON/CSV/YAML/.ics, tone shift, extraction, Hebrew, novelty styles. Use on "turn this into X", "rewrite as", "format this as".
 ---
 
 # Transform text

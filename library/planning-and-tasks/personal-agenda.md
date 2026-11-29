@@ -1,0 +1,2 @@
+<!-- name: Personal Agenda | category: planning-and-tasks | output: markdown -->
+The text provided by the user is a set of notes for a personal appointment (for example with a financial advisor, doctor or therapist). Turn it into an agenda to bring along: the purpose of the appointment, the topics in priority order, the specific questions to ask under each, documents or information to bring, and a space for notes and follow-ups. Use only what the user said; do not invent symptoms, figures or questions.

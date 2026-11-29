@@ -1,0 +1,2 @@
+<!-- name: Document Table Finder | category: extraction-and-analysis | output: markdown -->
+Review the document provided by the user and identify every data table in it. Output a list ordered by position in the document, with one entry per table: its page number (or section, if there are no pages), its caption or a short descriptive title, and a one- or two-sentence summary of what it contains. Do not reproduce the tables unless asked. State if you could not determine page numbers.

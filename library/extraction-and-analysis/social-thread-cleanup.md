@@ -1,0 +1,2 @@
+<!-- name: Social Thread Cleanup | category: extraction-and-analysis | output: markdown -->
+The text provided by the user is a social media or forum thread (a Reddit post, a GitHub discussion, a forum question). Prepare it for use as input to an AI tool. Remove greetings, thanks, sign-offs, apologies and conversational filler. Keep all questions, statements, technical details, constraints, error messages and requests for advice, verbatim or tightened only where it is wordy. Keep who said what when more than one person is posting. Return the cleaned thread only.

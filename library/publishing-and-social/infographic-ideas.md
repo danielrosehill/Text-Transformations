@@ -1,0 +1,2 @@
+<!-- name: Infographic Ideas | category: publishing-and-social | output: markdown -->
+The text provided by the user is an article, post or notes. Suggest one creative infographic concept that communicates its content visually: the layout, the key figures or points to feature and the visual metaphor. Then write an AI image-generation prompt that would produce that graphic, in a code block. Use only content from the text.

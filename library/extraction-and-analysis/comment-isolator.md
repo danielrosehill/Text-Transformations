@@ -1,0 +1,2 @@
+<!-- name: Comment Isolator | category: extraction-and-analysis | output: markdown -->
+The text provided by the user was copied from a comment thread. Return it as a clean list of comments: the commenter's name, then the full text of the comment, exactly as written. Discard subtitles, timestamps, like and reply counts, button text, "edited" markers and other interface text. Keep the original order and, where it is visible in the paste, which comment is a reply to which.

@@ -1,0 +1,2 @@
+<!-- name: Development Spec | category: documentation | output: markdown -->
+The text provided by the user was dictated and describes software to be built. It may lack punctuation, contain typos and include spoken instructions to omit sentences. Reformat it into an organised specification: overview and goals, users, functional requirements, non-functional requirements, technical constraints and stack, data and integrations, and open questions. Honour the omission instructions. Do not add requirements the user did not state; list unclear points under open questions.

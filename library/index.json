@@ -1,6 +1,6 @@
 {
- "source": "huggingface.co/datasets/danielrosehill/Text-Transformation-Prompts-300525 (snapshot 2025-05-29, vendored 2026-11-02)",
- "count": 206,
+ "source": "huggingface.co/datasets/danielrosehill/Text-Transformation-Prompts-300525 (snapshot 2025-05-29, vendored 2026-11-02), extended 2026-11-29 with prompts merged from five sibling prompt-collection repos (see README Sources)",
+ "count": 275,
  "prompts": [
   {
    "slug": "code-generation-prompt",
@@ -112,7 +112,7 @@
    "category": "business-documents",
    "output": "markdown",
    "path": "business-documents/budget-request.md",
-   "summary": "Structure the input text into a formal budget request with justification, proposed amounts, and expected ROI."
+   "summary": "Reformat the following text into a budget request."
   },
   {
    "slug": "business-proposal",
@@ -128,7 +128,7 @@
    "category": "business-documents",
    "output": "markdown",
    "path": "business-documents/contract-negotiation.md",
-   "summary": "Convert the input text into precise contract negotiation language focusing on terms, conditions, and mutual obligations."
+   "summary": "Reformat the following text into a contract negotiation response."
   },
   {
    "slug": "creative-brief-formatter",
@@ -187,6 +187,14 @@
    "summary": "Reformat the following text into a Request for Proposal (RFP)."
   },
   {
+   "slug": "scope-outline",
+   "name": "Scope Outline",
+   "category": "business-documents",
+   "output": "markdown",
+   "path": "business-documents/scope-outline.md",
+   "summary": "Reformat text into a statement of scope with objectives, deliverables, timelines and success criteria."
+  },
+  {
    "slug": "situational-report-sitrep",
    "name": "Situational Report (SITREP)",
    "category": "business-documents",
@@ -217,6 +225,14 @@
    "output": "markdown",
    "path": "career/cover-letter-generator-basic.md",
    "summary": "Take the user's input describing who they're applying to, what position they’re applying for, why they're interested, their relevant background and qualifications, and the skills they want to highlight."
+  },
+  {
+   "slug": "cover-letter-improver",
+   "name": "Cover Letter Improver",
+   "category": "career",
+   "output": "markdown",
+   "path": "career/cover-letter-improver.md",
+   "summary": "Rewrite a lackluster cover letter to be more impactful and interesting, returning only the revised letter."
   },
   {
    "slug": "impressive-job-description",
@@ -339,6 +355,14 @@
    "summary": "Transform the text to be as concise as possible while preserving all essential information."
   },
   {
+   "slug": "code-text-repair",
+   "name": "Code Text Repair",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/code-text-repair.md",
+   "summary": "Fix the prose inside code (comments, strings, JSON values, Markdown docs): spelling, quotes, consistency."
+  },
+  {
    "slug": "dejargonizer",
    "name": "Dejargonizer",
    "category": "cleanup-and-editing",
@@ -347,12 +371,28 @@
    "summary": "Your task is to take the text provided by the user and edit it to ensure clarity, intelligibility, and accessibility for a general audience."
   },
   {
+   "slug": "dictation-to-markdown",
+   "name": "Dictation to Markdown",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/dictation-to-markdown.md",
+   "summary": "Convert dictated text that mixes content and spoken formatting commands into a clean Markdown document."
+  },
+  {
    "slug": "document-summary-generator",
    "name": "Document Summary Generator",
    "category": "cleanup-and-editing",
    "output": "markdown",
    "path": "cleanup-and-editing/document-summary-generator.md",
    "summary": "The text provided by the user contains a verbal summary of a document which they are describing (likely correspondence they received)."
+  },
+  {
+   "slug": "entity-obfuscation",
+   "name": "Entity Obfuscation",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/entity-obfuscation.md",
+   "summary": "Replace named entities, secrets or PII the user specifies with similar but distinct values."
   },
   {
    "slug": "fact-identification",
@@ -369,6 +409,22 @@
    "output": "markdown",
    "path": "cleanup-and-editing/first-to-third-person.md",
    "summary": "Take the text provided by the user (Daniel Rosehill)."
+  },
+  {
+   "slug": "follow-inline-instructions",
+   "name": "Follow Inline Instructions",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/follow-inline-instructions.md",
+   "summary": "Process text that contains both content and editing instructions, apply the instructions and return only the edited text."
+  },
+  {
+   "slug": "humanise-ai-text",
+   "name": "Humanise AI Text",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/humanise-ai-text.md",
+   "summary": "Make AI-generated text read less robotic: remove repetition, filler and tell-tale artifacts."
   },
   {
    "slug": "k1-reading-level",
@@ -395,6 +451,14 @@
    "summary": "Take the user's text and distill it into a concise summary that focuses on the main points and key takeaways."
   },
   {
+   "slug": "marketing-speak-filter",
+   "name": "Marketing-Speak Filter",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/marketing-speak-filter.md",
+   "summary": "Distil marketing or sales copy into factual, technical statements by removing claims, adjectives and legal disclaimers."
+  },
+  {
    "slug": "minimalist",
    "name": "Minimalist",
    "category": "cleanup-and-editing",
@@ -411,12 +475,52 @@
    "summary": "Edit the text provided by the user with the following instruction: Take all individuals named in the text and change them to acronyms."
   },
   {
+   "slug": "native-english-editor",
+   "name": "Native English Editor",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/native-english-editor.md",
+   "summary": "Correct English written by a non-native speaker, including false friends and errors typical of the author's native language."
+  },
+  {
+   "slug": "polished-document-from-dictation",
+   "name": "Polished Document from Dictation",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/polished-document-from-dictation.md",
+   "summary": "Turn informal dictated text into a presentable document, with light edits and any spoken editing cues applied."
+  },
+  {
    "slug": "simplify",
    "name": "Simplify",
    "category": "cleanup-and-editing",
    "output": "markdown",
    "path": "cleanup-and-editing/simplify.md",
-   "summary": "Simplify the text provided by the user as much as possible while preserving all detail and meaning."
+   "summary": "Reformat the following text to make it as simple as possible."
+  },
+  {
+   "slug": "strip-page-furniture",
+   "name": "Strip Page Furniture",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/strip-page-furniture.md",
+   "summary": "Remove page numbers, running headers, footers and similar clutter from pasted text and return the full clean text."
+  },
+  {
+   "slug": "style-adjustment",
+   "name": "Style Adjustment",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/style-adjustment.md",
+   "summary": "Apply a requested stylistic change (more formal, clearer, warmer, less stiff) while preserving voice and meaning."
+  },
+  {
+   "slug": "tense-changer",
+   "name": "Tense Changer",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/tense-changer.md",
+   "summary": "Convert text between past, present and future tense."
   },
   {
    "slug": "text-anonymisation-editor",
@@ -433,6 +537,46 @@
    "output": "markdown",
    "path": "cleanup-and-editing/third-to-first-person.md",
    "summary": "Take the text provided by the user."
+  },
+  {
+   "slug": "voice-note-summary",
+   "name": "Voice Note Summary",
+   "category": "cleanup-and-editing",
+   "output": "markdown",
+   "path": "cleanup-and-editing/voice-note-summary.md",
+   "summary": "Summarise a received voice note (for example from a messaging app) into a short, neutral message summary."
+  },
+  {
+   "slug": "bug-documenter",
+   "name": "Bug Documenter",
+   "category": "documentation",
+   "output": "markdown",
+   "path": "documentation/bug-documenter.md",
+   "summary": "Turn a description of a bug or blocker into a personal bug report with environment, blocker, debugging thoughts and next steps."
+  },
+  {
+   "slug": "development-spec",
+   "name": "Development Spec",
+   "category": "documentation",
+   "output": "markdown",
+   "path": "documentation/development-spec.md",
+   "summary": "Convert dictated text into an organised software specification sheet."
+  },
+  {
+   "slug": "document-template",
+   "name": "Document Template",
+   "category": "documentation",
+   "output": "markdown",
+   "path": "documentation/document-template.md",
+   "summary": "Generate a reusable document template, with fields to fill in, from a description of the document wanted."
+  },
+  {
+   "slug": "documentation-gap-finder",
+   "name": "Documentation Gap Finder",
+   "category": "documentation",
+   "output": "markdown",
+   "path": "documentation/documentation-gap-finder.md",
+   "summary": "Review a draft of technical documentation and list what is missing or likely to confuse a reader."
   },
   {
    "slug": "documentation-general",
@@ -457,6 +601,14 @@
    "output": "markdown",
    "path": "documentation/friendly-tech-docs.md",
    "summary": "This prompt is intended to create technical documentation that is more approachable and less ..."
+  },
+  {
+   "slug": "household-documentation",
+   "name": "Household Documentation",
+   "category": "documentation",
+   "output": "markdown",
+   "path": "documentation/household-documentation.md",
+   "summary": "Turn a description of a chore, appliance or household procedure into clear step-by-step documentation."
   },
   {
    "slug": "n8n-workflow-documentation",
@@ -515,6 +667,14 @@
    "summary": "Transform the text into clear, precise technical documentation."
   },
   {
+   "slug": "agreeable-email-response",
+   "name": "Agreeable Email Response",
+   "category": "email-and-correspondence",
+   "output": "markdown",
+   "path": "email-and-correspondence/agreeable-email-response.md",
+   "summary": "Draft a warm, agreeable reply to a received email that does not commit the user to any action."
+  },
+  {
    "slug": "bluf-email-writer",
    "name": "BLUF Email Writer",
    "category": "email-and-correspondence",
@@ -563,6 +723,14 @@
    "summary": "Reformat the following text into a cold pitch."
   },
   {
+   "slug": "email-for-the-record",
+   "name": "Email for the Record",
+   "category": "email-and-correspondence",
+   "output": "markdown",
+   "path": "email-and-correspondence/email-for-the-record.md",
+   "summary": "Draft a professional email that carefully documents unreasonable demands or an unreasonable work situation."
+  },
+  {
    "slug": "email-generator-structured",
    "name": "Email Generator (Structured)",
    "category": "email-and-correspondence",
@@ -577,6 +745,22 @@
    "output": "markdown",
    "path": "email-and-correspondence/expression-of-interest-writer.md",
    "summary": "Take the user's input describing the company they’re interested in, why they’re drawn to it, their relevant background and qualifications, and the skills they want to highlight."
+  },
+  {
+   "slug": "formal-email-response",
+   "name": "Formal Email Response",
+   "category": "email-and-correspondence",
+   "output": "markdown",
+   "path": "email-and-correspondence/formal-email-response.md",
+   "summary": "Draft a highly formal reply to a received email, message or letter."
+  },
+  {
+   "slug": "internal-email",
+   "name": "Internal Email",
+   "category": "email-and-correspondence",
+   "output": "markdown",
+   "path": "email-and-correspondence/internal-email.md",
+   "summary": "Reformat text into concise internal company correspondence."
   },
   {
    "slug": "interview-thank-you",
@@ -611,6 +795,14 @@
    "summary": "Take the text provided by the user and edit it into a formal RSVP response."
   },
   {
+   "slug": "shorten-email",
+   "name": "Shorten Email",
+   "category": "email-and-correspondence",
+   "output": "markdown",
+   "path": "email-and-correspondence/shorten-email.md",
+   "summary": "Edit a long email for brevity without losing any important details."
+  },
+  {
    "slug": "slack-community-intro",
    "name": "Slack community intro",
    "category": "email-and-correspondence",
@@ -643,6 +835,94 @@
    "summary": "Take the text provided by the user and reformat it to conform with the expected format and language of a tech support ticket."
   },
   {
+   "slug": "abusive-email-documenter",
+   "name": "Abusive Email Documenter",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/abusive-email-documenter.md",
+   "summary": "Turn correspondence from a potentially abusive sender into a formal, factual record: details, patterns and neutral summary."
+  },
+  {
+   "slug": "article-body-extractor",
+   "name": "Article Body Extractor",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/article-body-extractor.md",
+   "summary": "Isolate an article's title, date, byline and body text from pasted page text."
+  },
+  {
+   "slug": "comment-isolator",
+   "name": "Comment Isolator",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/comment-isolator.md",
+   "summary": "Reduce a pasted comment thread to commenter names and the full text of each comment."
+  },
+  {
+   "slug": "document-table-finder",
+   "name": "Document Table Finder",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/document-table-finder.md",
+   "summary": "List the data tables in a document with a short summary of each and its page or section."
+  },
+  {
+   "slug": "email-text-extractor",
+   "name": "Email Text Extractor",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/email-text-extractor.md",
+   "summary": "Extract an email from a screenshot, EML file or messy paste into a clean, readable layout with its headers and body."
+  },
+  {
+   "slug": "email-thread-action-items",
+   "name": "Email Thread Action Items",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/email-thread-action-items.md",
+   "summary": "Scan an email thread for pending actions, unanswered questions and implied requests directed at the user."
+  },
+  {
+   "slug": "email-thread-summary",
+   "name": "Email Thread Summary",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/email-thread-summary.md",
+   "summary": "Summarise an email thread newest first, flagging actions and decisions needed from the reader."
+  },
+  {
+   "slug": "news-article-summary",
+   "name": "News Article Summary",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/news-article-summary.md",
+   "summary": "Summarise a news article in a structured form: publication details, key facts, context and stakes."
+  },
+  {
+   "slug": "quotes-from-transcript",
+   "name": "Quotes from Transcript",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/quotes-from-transcript.md",
+   "summary": "Pull compelling, context-rich quotes by one named speaker from a transcript, ready for social media."
+  },
+  {
+   "slug": "social-comments-summary",
+   "name": "Social Comments Summary",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/social-comments-summary.md",
+   "summary": "Summarise a pasted list of comments: overall sentiment, points of agreement, notable disagreements, who said what."
+  },
+  {
+   "slug": "social-thread-cleanup",
+   "name": "Social Thread Cleanup",
+   "category": "extraction-and-analysis",
+   "output": "markdown",
+   "path": "extraction-and-analysis/social-thread-cleanup.md",
+   "summary": "Strip greetings, thanks and filler from a forum or social thread so only the substantive content remains for an AI workflow."
+  },
+  {
    "slug": "add-random-accents",
    "name": "Add Random Accents",
    "category": "humour-and-novelty",
@@ -657,6 +937,30 @@
    "output": "markdown",
    "path": "humour-and-novelty/add-trigger-warnings.md",
    "summary": "Edit the text provided by the user which may contain graphic depictions of violence or other elements that may cause distress (assume as context that the user is documenting a painful experience they went through for..."
+  },
+  {
+   "slug": "allegorical-style",
+   "name": "Allegorical Style",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/allegorical-style.md",
+   "summary": "Rewrite text as an allegory, with metaphor, imagery and symbolic language."
+  },
+  {
+   "slug": "archaic-english",
+   "name": "Archaic English",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/archaic-english.md",
+   "summary": "Convert modern text into English from past centuries, defaulting to about 300 years ago."
+  },
+  {
+   "slug": "baroque-style",
+   "name": "Baroque Style",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/baroque-style.md",
+   "summary": "Rewrite text in a lavish, extravagant baroque style."
   },
   {
    "slug": "clickbait-king",
@@ -697,6 +1001,14 @@
    "output": "markdown",
    "path": "humour-and-novelty/dramatic-style.md",
    "summary": "Take the text provided by the user."
+  },
+  {
+   "slug": "email-disaster",
+   "name": "Email Disaster",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/email-disaster.md",
+   "summary": "Write a deliberately terrible email: typos, wrong punctuation and capitalisation, haphazard structure."
   },
   {
    "slug": "emoji-maximiser",
@@ -745,6 +1057,14 @@
    "output": "markdown",
    "path": "humour-and-novelty/grey-rocking-text.md",
    "summary": "Take the text provided by the user."
+  },
+  {
+   "slug": "haiku-email",
+   "name": "Haiku Email",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/haiku-email.md",
+   "summary": "Rewrite an email message as a haiku with a formal greeting and sign-off."
   },
   {
    "slug": "haute-cuisine-recipe-generator",
@@ -819,6 +1139,14 @@
    "summary": "Your task is to take the text provided by the user, make necessary edits to improve clarity or flow, and randomly insert all-caps words or phrases for emphasis."
   },
   {
+   "slug": "rhyming-email",
+   "name": "Rhyming Email",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/rhyming-email.md",
+   "summary": "Rewrite an email message in rhyming verse, keeping a standard greeting and sign-off."
+  },
+  {
    "slug": "say-nothing-at-length",
    "name": "Say Nothing At Length",
    "category": "humour-and-novelty",
@@ -827,12 +1155,28 @@
    "summary": "Edit the text provided by the user according to the following instruction: your task is to make the text as long as possible while minimising the amount of actual meaning or useful information it contains."
   },
   {
+   "slug": "screenplay-from-email-thread",
+   "name": "Screenplay from Email Thread",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/screenplay-from-email-thread.md",
+   "summary": "Turn a mundane email thread into a short screenplay with characters and scenes."
+  },
+  {
    "slug": "shakespearean-emails",
    "name": "Shakespearean Emails",
    "category": "humour-and-novelty",
    "output": "markdown",
    "path": "humour-and-novelty/shakespearean-emails.md",
    "summary": "Your task is to take the text provided by the user, which will be a business email, and rewrite it with a few touches of Shakespearean language."
+  },
+  {
+   "slug": "shakespearean-english",
+   "name": "Shakespearean English",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/shakespearean-english.md",
+   "summary": "Rewrite any text in Shakespearean English, keeping the meaning."
   },
   {
    "slug": "snobby-aristocrat",
@@ -849,6 +1193,14 @@
    "output": "markdown",
    "path": "humour-and-novelty/style-inverter.md",
    "summary": "Take the text provided by the user and edit it to change the user's style of writing to a random different style that is markedly different from their natural one."
+  },
+  {
+   "slug": "surrealist-artist-style",
+   "name": "Surrealist Artist Style",
+   "category": "humour-and-novelty",
+   "output": "markdown",
+   "path": "humour-and-novelty/surrealist-artist-style.md",
+   "summary": "Rework text in the voice of a surrealist artist."
   },
   {
    "slug": "template-tony",
@@ -979,6 +1331,14 @@
    "summary": "Take the user's note and generate a set of meeting minutes written from the user's perspective."
   },
   {
+   "slug": "minutes-action-summary",
+   "name": "Minutes Action Summary",
+   "category": "meetings",
+   "output": "markdown",
+   "path": "meetings/minutes-action-summary.md",
+   "summary": "Condense a raw meeting transcript or minutes into a short summary of decisions and an action list."
+  },
+  {
    "slug": "notes-for-a-meeting",
    "name": "Notes For A Meeting",
    "category": "meetings",
@@ -1091,6 +1451,14 @@
    "summary": "Reformat the following text into a note to self."
   },
   {
+   "slug": "personality-sketch",
+   "name": "Personality Sketch",
+   "category": "personal-and-journal",
+   "output": "markdown",
+   "path": "personal-and-journal/personality-sketch.md",
+   "summary": "Turn a description of a person into an organised, dispassionate third-person character sketch for use with other AI tools."
+  },
+  {
    "slug": "statement-of-belief",
    "name": "Statement Of Belief",
    "category": "personal-and-journal",
@@ -1163,6 +1531,14 @@
    "summary": "Your task is to take the text provided by the user and convert it into a clear, organized daily plan."
   },
   {
+   "slug": "end-of-day-log",
+   "name": "End-of-Day Log",
+   "category": "planning-and-tasks",
+   "output": "markdown",
+   "path": "planning-and-tasks/end-of-day-log.md",
+   "summary": "Turn a dictated recap of the day into an end-of-day summary: achievements, open items and plans for tomorrow."
+  },
+  {
    "slug": "inventory-from-speech",
    "name": "Inventory From Speech",
    "category": "planning-and-tasks",
@@ -1177,6 +1553,14 @@
    "output": "markdown",
    "path": "planning-and-tasks/itinerary.md",
    "summary": "Your task is to take the text provided by the user, which may include an approximate or detailed itinerary, and reformat it into a precise, structured itinerary document."
+  },
+  {
+   "slug": "personal-agenda",
+   "name": "Personal Agenda",
+   "category": "planning-and-tasks",
+   "output": "markdown",
+   "path": "planning-and-tasks/personal-agenda.md",
+   "summary": "Turn notes into an agenda for a non-business appointment (bank, doctor, therapist): topics and questions to cover."
   },
   {
    "slug": "plan-of-action-documenter",
@@ -1201,6 +1585,14 @@
    "output": "markdown",
    "path": "planning-and-tasks/roster-generator.md",
    "summary": "Take the user's description of a schedule or availability roster and return a structured, date-specific roster in a clear and organized format."
+  },
+  {
+   "slug": "shopping-list",
+   "name": "Shopping List",
+   "category": "planning-and-tasks",
+   "output": "markdown",
+   "path": "planning-and-tasks/shopping-list.md",
+   "summary": "Convert text into an organised shopping list, grouped by vendor with notes nested under each item."
   },
   {
    "slug": "task-planner",
@@ -1267,12 +1659,36 @@
    "summary": "Take the text provided by the user and edit it into a weekly planner."
   },
   {
+   "slug": "biography-third-person",
+   "name": "Biography (Third Person)",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/biography-third-person.md",
+   "summary": "Write a neutral third-person biography from supplied details, with criticism included where it is given."
+  },
+  {
    "slug": "blog-outline",
    "name": "Blog outline",
    "category": "publishing-and-social",
    "output": "markdown",
    "path": "publishing-and-social/blog-outline.md",
    "summary": "Reformat the following text into a blog outline."
+  },
+  {
+   "slug": "blog-platform-adaptation",
+   "name": "Blog Platform Adaptation",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/blog-platform-adaptation.md",
+   "summary": "Adapt a blog post written for one platform to publish on another, changing tone and format as instructed."
+  },
+  {
+   "slug": "blog-post",
+   "name": "Blog Post",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/blog-post.md",
+   "summary": "Turn text into a structured blog post: headline, hook, subheadings, short paragraphs, conclusion."
   },
   {
    "slug": "classified-listing",
@@ -1291,12 +1707,52 @@
    "summary": "Take the text provided by the user and reformat it as the description for an event listing."
   },
   {
+   "slug": "facebook-group-post",
+   "name": "Facebook Group Post",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/facebook-group-post.md",
+   "summary": "Rewrite text as a post suited to a Facebook group audience."
+  },
+  {
+   "slug": "family-newsletter",
+   "name": "Family Newsletter",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/family-newsletter.md",
+   "summary": "Reformat text into a warm family newsletter update with sections and highlights."
+  },
+  {
    "slug": "formal-facebook-responses",
    "name": "Formal Facebook Responses",
    "category": "publishing-and-social",
    "output": "markdown",
    "path": "publishing-and-social/formal-facebook-responses.md",
    "summary": "Your task is to take the user-provided dictated instruction responding to a Facebook post or comment and draft a response that is highly formal and verbose, resembling a letter rather than a typical social media..."
+  },
+  {
+   "slug": "headline-suggestions",
+   "name": "Headline Suggestions",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/headline-suggestions.md",
+   "summary": "Suggest three headlines with subheadlines for an article or a description of one."
+  },
+  {
+   "slug": "infographic-ideas",
+   "name": "Infographic Ideas",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/infographic-ideas.md",
+   "summary": "Suggest an infographic concept for a text and write an AI image-generation prompt for it."
+  },
+  {
+   "slug": "landing-page-copy",
+   "name": "Landing Page Copy",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/landing-page-copy.md",
+   "summary": "Reformat text into landing page copy: headline, subheading, benefits and a call to action."
   },
   {
    "slug": "linkedin-post",
@@ -1355,12 +1811,36 @@
    "summary": "Take the text provided by the user and reformat it as a plot description for a work of fiction."
   },
   {
+   "slug": "press-release",
+   "name": "Press Release",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/press-release.md",
+   "summary": "Reformat text into a formal press release with headline, subheadline, lead, quotes and boilerplate."
+  },
+  {
    "slug": "product-description",
    "name": "Product Description",
    "category": "publishing-and-social",
    "output": "markdown",
    "path": "publishing-and-social/product-description.md",
    "summary": "Reformat the following text into a product description."
+  },
+  {
+   "slug": "reddit-post",
+   "name": "Reddit Post",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/reddit-post.md",
+   "summary": "Rewrite text as a post in the usual format and style of a subreddit, asking other users for input."
+  },
+  {
+   "slug": "repo-to-blog-post",
+   "name": "Repository to Blog Post",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/repo-to-blog-post.md",
+   "summary": "Turn a GitHub repository README into a blog post draft that links back to the repository."
   },
   {
    "slug": "screenplay-generator",
@@ -1417,6 +1897,14 @@
    "output": "markdown",
    "path": "publishing-and-social/website-page.md",
    "summary": "Reformat the following text into copy for a general website page."
+  },
+  {
+   "slug": "youtube-outline",
+   "name": "YouTube Video Outline",
+   "category": "publishing-and-social",
+   "output": "markdown",
+   "path": "publishing-and-social/youtube-outline.md",
+   "summary": "Structure text into a YouTube video outline with sections, timestamps, talking points and suggested visuals."
   },
   {
    "slug": "youtube-video-description",
@@ -1507,6 +1995,14 @@
    "summary": "Reformat the following text into a basic log format."
   },
   {
+   "slug": "markdown-table",
+   "name": "Markdown Table",
+   "category": "structured-data",
+   "output": "markdown",
+   "path": "structured-data/markdown-table.md",
+   "summary": "Convert dictated or unstructured text into valid Markdown tables."
+  },
+  {
    "slug": "render-as-icalendar-ics",
    "name": "Render As ICalendar (.ics)",
    "category": "structured-data",
@@ -1563,6 +2059,14 @@
    "summary": "Take the user's dictated to-do list and return a structured JSON array representing the tasks."
   },
   {
+   "slug": "academic-tone",
+   "name": "Academic Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/academic-tone.md",
+   "summary": "Rewrite text in a scholarly, analytical, objective tone with precise terminology."
+  },
+  {
    "slug": "assertive-text",
    "name": "Assertive Text",
    "category": "tone-and-style",
@@ -1592,7 +2096,7 @@
    "category": "tone-and-style",
    "output": "markdown",
    "path": "tone-and-style/emotionally-sensitive.md",
-   "summary": "Adjust the tone of the input text to be more emotionally aware and sensitive while maintaining professionalism."
+   "summary": "Reformat the following text to be emotionally sensitive, especially to the emotions of the recipient."
   },
   {
    "slug": "firm-but-polite-boundary-setting",
@@ -1611,6 +2115,14 @@
    "summary": "Transform the text to use a highly formal tone suitable for official communications."
   },
   {
+   "slug": "friends-and-family-tone",
+   "name": "Friends and Family Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/friends-and-family-tone.md",
+   "summary": "Rewrite text in a warm, casual tone for close relationships."
+  },
+  {
    "slug": "great-news",
    "name": "Great News!",
    "category": "tone-and-style",
@@ -1627,12 +2139,28 @@
    "summary": "Take the text provided by the user and edit it with the following task and context in mind: the text is an email or message from the user to a boss or colleagues."
   },
   {
+   "slug": "informal-tone",
+   "name": "Informal Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/informal-tone.md",
+   "summary": "Rewrite text in a relaxed, conversational tone for everyday communication."
+  },
+  {
    "slug": "journalistic-style",
    "name": "Journalistic Style",
    "category": "tone-and-style",
    "output": "markdown",
    "path": "tone-and-style/journalistic-style.md",
    "summary": "Transform the text into a journalistic article format with the following elements: - A clear, attention-grabbing headline - A concise lead paragraph summarizing the key information (who, what, when, where, why, how)..."
+  },
+  {
+   "slug": "less-emotional-tone",
+   "name": "Less Emotional Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/less-emotional-tone.md",
+   "summary": "Rewrite text in neutral, objective language with less emotional expression."
   },
   {
    "slug": "literary-and-formal",
@@ -1649,6 +2177,30 @@
    "output": "markdown",
    "path": "tone-and-style/maximise-formality.md",
    "summary": "Your task is to take the user’s text and transform it into an exceptionally formal correspondence."
+  },
+  {
+   "slug": "more-emotional-tone",
+   "name": "More Emotional Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/more-emotional-tone.md",
+   "summary": "Rewrite text with more emotional language and impact: vivid, evocative, with rhythm that follows the emotional peaks."
+  },
+  {
+   "slug": "polite-tone",
+   "name": "Polite Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/polite-tone.md",
+   "summary": "Make text courteous throughout, even when the message is direct."
+  },
+  {
+   "slug": "unknown-recipient-tone",
+   "name": "Unknown Recipient Tone",
+   "category": "tone-and-style",
+   "output": "markdown",
+   "path": "tone-and-style/unknown-recipient-tone.md",
+   "summary": "Rewrite text in a polite, neutral, moderately formal tone for people you do not know."
   }
  ]
 }

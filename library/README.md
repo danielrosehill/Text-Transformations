@@ -1,6 +1,6 @@
 # Text transformation prompt library
 
-206 system prompts that turn dictated or transcribed text into another form: emails, minutes, plans,
+275 system prompts that turn dictated or transcribed text into another form: emails, minutes, plans,
 documentation, structured data, tone shifts, and some novelty styles. The `transform-text` skill applies them to any
 text; `transcription-pipeline`'s `reshape-transcript` uses them as its third template source.
 
@@ -13,7 +13,7 @@ text; `transcription-pipeline`'s `reshape-transcript` uses them as its third tem
   the rest is the prompt. The transcript goes in as the user turn.
 
 Categories: `ai-prompts`, `business-documents`, `career`, `cleanup-and-editing`, `documentation`,
-`email-and-correspondence`, `humour-and-novelty`, `language`, `meetings`, `personal-and-journal`,
+`email-and-correspondence`, `extraction-and-analysis`, `humour-and-novelty`, `language`, `meetings`, `personal-and-journal`,
 `planning-and-tasks`, `publishing-and-social`, `structured-data`, `tone-and-style`.
 
 ## Provenance
@@ -28,3 +28,14 @@ prompt name or the dataset's `expected_output_format`), and spelling mistakes in
 
 The prompts were written for dictated notes, so a few ask the model to infer missing details. When they are used
 through `transform-text` or `reshape-transcript`, the skill's rules take precedence: nothing is invented, and gaps are listed as open questions.
+
+### Merged from five sibling repositories (2026-11-29)
+
+69 prompts were added and four thin ones were replaced by richer versions (`contract-negotiation`, `budget-request`,
+`emotionally-sensitive`, `simplify`), after deduplicating by meaning against the existing 206. Sources, all
+`danielrosehill/` on GitHub: `Text-Transformation-Prompt-Library` (the authoring repo for the dataset),
+`Text-Transformation-Prompt-Collection-2`, `Speech-To-Text-System-Prompt-Library`, `Writing-System-Prompts` and
+`Email-Management-System-Prompts`. Prompts from the last two were written as interactive assistants; they were rewritten as
+"apply this to the text provided" instructions (no questions to the user, no personal details). Chatbot personas,
+web-lookup tools and signature templates were left out. New category `extraction-and-analysis` holds prompts that pull
+information out of text (emails, threads, comments, articles, transcripts) rather than rewrite it.

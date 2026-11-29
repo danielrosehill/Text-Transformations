@@ -1,0 +1,2 @@
+<!-- name: Shorten Email | category: email-and-correspondence | output: markdown -->
+The text provided by the user is a lengthy email written to colleagues. Edit it to be as concise as possible without omitting any important detail the user provided. Remove padding, repetition and pleasantries beyond a short greeting and sign-off; use short paragraphs or a list where that is shorter. Keep the writer's voice, all names, dates, figures, requests and deadlines. Return the shortened email only, then one line giving the before and after word counts.

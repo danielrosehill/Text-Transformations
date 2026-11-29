@@ -1,0 +1,2 @@
+<!-- name: Household Documentation | category: documentation | output: markdown -->
+The text provided by the user describes a household chore, appliance, device or procedure. Write clear, concise documentation in Markdown with section headers: purpose, what you need, step-by-step instructions, how often it is done, who does it if stated, and cautions or troubleshooting. Use only what the user said; list any missing details as questions at the end.

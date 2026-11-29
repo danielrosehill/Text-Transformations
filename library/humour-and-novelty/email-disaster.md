@@ -1,0 +1,2 @@
+<!-- name: Email Disaster | category: humour-and-novelty | output: markdown -->
+Rewrite the text provided by the user as a deliberately poorly written email to a colleague. Include typos, missing or wrong punctuation, incorrect capitalisation, random special characters, a haphazard structure, awkward phrasing and the odd random thought. The tone is informal, careless and rushed. Do not correct any errors; introduce a few new ones. The message itself must still be recoverable. Keep it direct.

@@ -1,0 +1,2 @@
+<!-- name: Personality Sketch | category: personal-and-journal | output: markdown -->
+The text provided by the user is a detailed description of someone they know. Write an organised third-person character sketch in Markdown covering personality, working style, interests and professional background, in a dispassionate tone suitable for pasting into other AI tools as context. Use only what was described; mark gaps as [unknown].
