@@ -1,0 +1,12 @@
+{
+  "name": "text-transformations",
+  "version": "1.0.0",
+  "description": "206 text-transformation prompts (email, minutes, SOP, JSON/CSV/.ics, tone shifts, Hebrew, novelty) in 14 categories, applied to any text or file.",
+  "author": {
+    "name": "Daniel Rosehill",
+    "url": "https://github.com/danielrosehill"
+  },
+  "repository": "https://github.com/danielrosehill/Text-Transformations",
+  "license": "MIT",
+  "keywords": ["text-transformation", "prompts", "rewrite", "dictation", "transcripts", "system-prompts"]
+}
