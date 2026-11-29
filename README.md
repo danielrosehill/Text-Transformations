@@ -69,7 +69,7 @@ claude plugins install text-transformations@danielrosehill
 - [`transcription-pipeline`](https://github.com/danielrosehill/Transcription-Pipeline): recordings to clean
   transcripts; its `reshape-transcript` skill uses this library.
 - [`novelty-text-editor`](https://github.com/danielrosehill/Claude-Novelty-Text-Editor-Plugin): comic rewrite styles as dedicated skills.
-- [`data-transformations`](https://github.com/danielrosehill/Data-Transformations): data conversion, extraction and generation prompts (in development); the sibling to this plugin for data rather than prose.
+- [`data-transformations`](https://github.com/danielrosehill/Data-Transformations): data conversion, extraction and generation prompts; the sibling to this plugin for data rather than prose.
 
 ## License
 

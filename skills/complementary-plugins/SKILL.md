@@ -11,7 +11,7 @@ Plugins that hand text to `text-transformations` or transform text in their own 
 |--------|-------------|--------------|------|
 | `transcription-pipeline` | `danielrosehill` | Recordings to clean transcripts (collect, preprocess, transcribe, clean, label speakers), then reshapes them with this library | https://github.com/danielrosehill/Transcription-Pipeline |
 | `novelty-text-editor` | `danielrosehill` | Deliberately ridiculous rewrites (Shakespearean, chaos-case, over-salesy) and length transforms | https://github.com/danielrosehill/Claude-Novelty-Text-Editor-Plugin |
-| `data-transformations` | `danielrosehill` | Sibling plugin for data: conversion between formats, extraction and generation prompts (in development) | https://github.com/danielrosehill/Data-Transformations |
+| `data-transformations` | `danielrosehill` | Sibling plugin for data: conversion between formats, extraction and generation prompts | https://github.com/danielrosehill/Data-Transformations |
 
 ## Procedure
 
@@ -21,7 +21,7 @@ Plugins that hand text to `text-transformations` or transform text in their own 
    claude plugins marketplace add danielrosehill/Claude-Code-Plugins   # once per machine
    claude plugins install transcription-pipeline@danielrosehill
    claude plugins install novelty-text-editor@danielrosehill
-   claude plugins install data-transformations@danielrosehill   # once published
+   claude plugins install data-transformations@danielrosehill
    ```
 3. If the user's setup discovers skills on demand instead of installing plugins (a skills catalogue or
    gateway), say so and don't install: search the catalogue for the plugin name instead.
